@@ -2,7 +2,7 @@
 
 # 🎄 Hòa Nhịp Giáng Sinh — Terminal Karaoke & ASCII Show
 
-**Trình phát nhạc karaoke và hoạt cảnh Giáng Sinh (kèm Đội Tàu Astral) chạy trực tiếp trong terminal bằng Python.**
+**Trình phát nhạc karaoke và hoạt cảnh Giáng Sinh chạy trực tiếp trong terminal bằng Python.**
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Rich](https://img.shields.io/badge/UI-Rich-ff69b4)
